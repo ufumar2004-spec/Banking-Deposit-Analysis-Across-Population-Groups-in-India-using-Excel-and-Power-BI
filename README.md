@@ -40,31 +40,31 @@ The data is collected in Indian Data Portal which is a real time data which cont
 ## Key Insights
 
 • Total deposits Over Year Vs Region(clustered column chart)
-  Compares deposit growth across different regions over multiple years.
+  - Compares deposit growth across different regions over multiple years.
   
 • Total deposits by Year Vs Population Group(stacked column chart)
-   Shows how each population group contributes to total deposits year-wise.
+   - Shows how each population group contributes to total deposits year-wise.
   
 • Total deposits by population Group(Pie chart)
-  Displays the overall share of deposits among different population segments.
+  - Displays the overall share of deposits among different population segments.
   
 • Total deposits by State Name(clustered bar chart)
-  Ranks states based on their total deposit contribution.
+  - Ranks states based on their total deposit contribution.
   
 • Total deposits by Year(Line Chart)
-  Illustrates the trend and growth pattern of deposits over time.
+  - Illustrates the trend and growth pattern of deposits over time.
   
 • Offices Vs deposits analysis by Region(Scatter Plot)
-  Analyzes the relationship between number of offices and deposits across regions.
+  - Analyzes the relationship between number of offices and deposits across regions.
   
 • Total No Of Offices in States(Tree Map)
-  Highlights the distribution of banking offices across different states.
+  - Highlights the distribution of banking offices across different states.
   
 • Total Deposit by State(Bubble Map)
-  Visualizes geographic concentration of deposits across states in India.
+ - Visualizes geographic concentration of deposits across states in India.
   
 • state wise deposit Table (Matrix)
-  Provides a detailed comparison of deposits across states and time periods.
+  - Provides a detailed comparison of deposits across states and time periods.
 
 ## Slicers and KPI cards
  Implemented slicers and KPI cards to enable dynamic and interactive filtering of the dashboard
