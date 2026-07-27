@@ -4,8 +4,10 @@
 
 Built an interactive Power BI dashboard using real-world banking data (2019–2022), with data cleaning performed in Excel. Analyzed deposit trends across regions, states, and population groups to identify key drivers behind the 2020 decline and 2022 growth. Implemented DAX measures and advanced visuals to deliver insights on performance and operational efficiency.
 
+
 ## Data Source
 The data is collected in Indian Data Portal which is a real time data which contains 10 columns and 14038 rows.
+
 
 ## Tools 
 
@@ -18,6 +20,7 @@ The data is collected in Indian Data Portal which is a real time data which cont
 • Power BI
 
 • DAX
+
 
 ## Data Cleaning & Preparation
 
@@ -36,6 +39,7 @@ The data is collected in Indian Data Portal which is a real time data which cont
 • Verified and cleaned Region Codes and mappings to match dimension tables.
 
 • Handled inconsistent naming issues (e.g., different spellings of states/regions).
+
 
 ## Key Insights
 
@@ -66,8 +70,10 @@ The data is collected in Indian Data Portal which is a real time data which cont
 • state wise deposit Table (Matrix)
   - Provides a detailed comparison of deposits across states and time periods.
 
+
 ## Slicers and KPI cards
  Implemented slicers and KPI cards to enable dynamic and interactive filtering of the dashboard
+
 
 ## Key Business Insights
 
@@ -83,6 +89,7 @@ The data is collected in Indian Data Portal which is a real time data which cont
 
 • Some regions show high accounts but relatively lower deposits, indicating low-value customer base.
 
+
 ## Business Recommendations
 
 • Focus expansion in high-performing regions (where deposits per office are already strong) to maximize returns.
@@ -96,6 +103,7 @@ The data is collected in Indian Data Portal which is a real time data which cont
 • Analyze regions with high offices but low deposits and optimize operations or reduce cost.
 
 • Leverage urban and semi-urban dominance by introducing premium banking products.
+
 
 ## Conclusion
 
